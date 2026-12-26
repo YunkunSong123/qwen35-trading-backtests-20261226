@@ -1,0 +1,11 @@
+instrument_id,quantity,average_entry,leverage,margin_mode,realized_pnl,collateral_cash,residual_debt,risk_status
+hyperliquid:BNB,0.000000,0,1,cross,408.903390,0,0,known
+hyperliquid:BTC,0.000000,0,1,cross,194.805980,0,0,known
+hyperliquid:DOGE,0.000000,0,1,cross,-233.227124,0,0,known
+hyperliquid:ETH,0.000000,0,1,cross,2392.702513,0,0,known
+hyperliquid:HYPE,0.000000,0,1,cross,58.448745,0,0,known
+hyperliquid:SOL,0.000000,0,1,cross,947.516924,0,0,known
+hyperliquid:TRX,30072.717602,0.339549690,1,cross,-129.266952,0,0,known
+hyperliquid:XMR,0.000000,0,1,cross,758.630810,0,0,known
+hyperliquid:XRP,0.000000,0,1,cross,-627.550116,0,0,known
+hyperliquid:ZEC,0.000000,0,1,cross,2684.908650,0,0,known

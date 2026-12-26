@@ -1,0 +1,7 @@
+instrument_id,quantity,average_entry,leverage,margin_mode,realized_pnl,collateral_cash,residual_debt,risk_status
+hyperliquid:xyz:BRENTOIL,49.15,87.9199,1,cross,-507.565746,0,0,known
+hyperliquid:xyz:CL,34.700,83.385,1,cross,-534.518932,0,0,known
+hyperliquid:xyz:COPPER,715.79,6.6321,1,cross,180.937965,0,0,known
+hyperliquid:xyz:GOLD,0.0000,0,1,cross,-70.712292,0,0,known
+hyperliquid:xyz:NATGAS,1000.0,2.87443,1,cross,-47.653425,0,0,known
+hyperliquid:xyz:SILVER,0.00,0,1,cross,-1.066136,0,0,known
